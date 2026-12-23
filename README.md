@@ -11,7 +11,7 @@
 
 [![version](https://www.r-pkg.org/badges/version/shinylogs)](https://CRAN.R-project.org/package=shinylogs)
 [![cran
-checks](https://cranchecks.info/badges/worst/shinylogs)](https://cranchecks.info/pkgs/shinylogs)
+checks](https://badges.cranchecks.info/worst/shinylogs.svg)](https://cran.r-project.org/web/checks/check_results_shinylogs.html)
 [![Lifecycle:
 stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html)
 [![Project Status: Active The project has reached a stable, usable state
